@@ -1,9 +1,9 @@
 ---
-name: linkedin-improve
+name: linkedin-ats-optimizer
 description: Audits a LinkedIn profile for Recruiter search, job matching and ATS filters, produces a prioritized report, then applies the chosen improvements with confirmation. Use when analyzing, optimizing or reviewing a LinkedIn profile.
 ---
 
-# Improve a LinkedIn profile for Recruiter, matching and ATS
+# LinkedIn ATS Optimizer
 
 This skill audits the given LinkedIn profile, produces a report of findings and prioritized improvements and, with the user's approval, applies the chosen improvements to the profile (or hands over ready-to-paste text).
 
